@@ -1,4 +1,4 @@
-package edu.yourname.algorithms;
+package aalgorithms;
 
 public final class Metrics {
     public static long comparisons = 0;
